@@ -1,0 +1,12 @@
+{
+  "name": "norm",
+  "description": "annp-jp の開発の標準",
+  "owner": { "name": "annp-jp" },
+  "plugins": [
+    {
+      "name": "norm",
+      "source": "./",
+      "description": "開発の進め方の標準"
+    }
+  ]
+}
