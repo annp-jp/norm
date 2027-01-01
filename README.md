@@ -101,6 +101,14 @@ norm は Claude Code のプラグインとして入れる。プロジェクト�
 }
 ```
 
+設定を書いただけでは入らない。使う端末ごとに1回、プロジェクトのフォルダで次を実行する。
+
+```sh
+claude plugin install norm@norm --scope project
+```
+
+`norm` が見つからないと言われたら、先に `claude plugin marketplace add annp-jp/norm` を実行する。終わったら Claude Code を開き直し、`/norm:work` が候補に出ることを確かめる。
+
 `AGENTS.md` には「開発の作業は `/norm:work` に沿って進める」の1行と、次のことを書く。ないものは「なし」と理由を書く。
 
 - 静的解析・自動テスト・E2E のコマンドと、CI で動いているか
